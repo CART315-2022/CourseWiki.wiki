@@ -1,4 +1,4 @@
-### Session 1:
+### Session 1: January 7
 * Class intro and syllabus
 * Topic: Scoping
 * Tools demonstration
@@ -8,7 +8,7 @@
   * [Construct 3](https://www.construct.net/)
 * _Assignment introduction: Make a thing!_
 
-### Session 2:
+### Session 2: January 14
 * **Assignment presentations** (5%)
 * Intro to source control with Git & Github
 * _Unity basics 1:_ (5%)
@@ -16,7 +16,7 @@
   * Scene graph
   * Character controller
 
-### Session 3:
+### Session 3: January 21
 * Topic: Prototyping
 * _Unity basics 2:_ (5%)
   * Prefabs
@@ -25,7 +25,7 @@
   * Collision detection
   * Physics, vector math
 
-### Session 4:
+### Session 4: January 28
 * Topic: Playtesting
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
@@ -34,46 +34,46 @@
   * Terrain, animations (if time allows)
 * _Assignment introduction: Prototypes and Design Journal_
 
-### Session 5:
+### Session 5: February 4
 * **Prototype 1 due** (10%)
 * Unity Workshop
 
-### Session 6:
+### Session 6: February 11
 * **Prototype 1 playtest due** (7%)
 * In-class playtests
 
-### Session 7:
+### Session 7: February 18
 * **Prototype 1 playtest notes & reflections due**
 * **Prototype 2 due** (10%)
 * Unity Workshop
 
-### Reading Week
-* No class
-
-### Session 8:
+### Session 8: February 25
 * **Prototype 2 playtest due** (7%)
 * In-class playtests
 
-### Session 9:
+### Reading Week
+* No class
+
+### Session 9: March 11
 * **Prototype 2 playtest notes & reflections due**
 * **Prototype 3 due** (10%)
 * Unity Workshop
 
-### Session 10:
+### Session 10: March 18
 * **Prototype 3 playtest due** (7%)
 * In-class playtests
 * _Assignment introduction: iterative prototyping_
 
-### Session 11:
+### Session 11: March 25
 * **Prototype 3 playtest notes & reflections due**
 * **Iterative prototype due** (10%)
 * Unity Workshop
 
-### Session 12:
+### Session 12: April 1
 * **Iterative prototype playtest due** (7%)
 * In-class playtests
 * _Assignment introduction: Project finalization_
 
-### Session 13:
+### Session 13: April 8
 * **Iterative prototype playtest notes & reflections due**
 * **Final project presentations** (12%)
