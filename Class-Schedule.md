@@ -72,4 +72,4 @@
 * _Assignment introduction: Project finalization_
 
 ### Session 13:
-* **Final project presentations** (10%)
+* **Final project presentations** (12%)
