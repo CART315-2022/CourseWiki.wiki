@@ -35,41 +35,41 @@
 * _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5:
-* **Prototype 1 due** (12%)
+* **Prototype 1 due** (10%)
 * Unity Workshop
 
 ### Session 6:
-* **Prototype 1 playtest due** (5%)
+* **Prototype 1 playtest due** (7%)
 * In-class playtests
 
 ### Session 7:
-* **Prototype 2 due** (12%)
+* **Prototype 2 due** (10%)
 * Unity Workshop
 
 ### Reading Week
 * No class
 
 ### Session 8:
-* **Prototype 2 playtest due** (5%)
+* **Prototype 2 playtest due** (7%)
 * In-class playtests
 
 ### Session 9:
-* **Prototype 3 due** (12%)
+* **Prototype 3 due** (10%)
 * Unity Workshop
 
 ### Session 10:
-* **Prototype 3 playtest due** (5%)
+* **Prototype 3 playtest due** (7%)
 * In-class playtests
 * _Assignment introduction: iterative prototyping_
 
 ### Session 11:
-* **Iterative prototype due** (12%)
+* **Iterative prototype due** (10%)
 * Unity Workshop
 
 ### Session 12:
-* **Iterative prototype playtest due** (5%)
+* **Iterative prototype playtest due** (7%)
 * In-class playtests
 * _Assignment introduction: Project finalization_
 
 ### Session 13:
-* **Final project presentations** (12%)
+* **Final project presentations** (10%)
