@@ -12,9 +12,9 @@
 * **Assignment presentations** (5%)
 * Intro to source control with Git & Github
 * _Unity basics 1:_ (5%)
-  * Character controller
   * 3D space
   * Scene graph
+  * Character controller
 
 ### Session 3:
 * Topic: Prototyping
