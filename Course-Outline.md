@@ -49,7 +49,7 @@ I recommend you make use of these Unity resources and tutorials for your assignm
 Additional resources can also be found on the [[Resources]] page.
 
 ### Accessibility & Inclusion
-Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, the actions of other students, work or child-care responsibilities, trauma, or any other reason. 
+Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accomodations in order to participate - whether that is because of disability, interactions with other students, work or child-care responsibilities, trauma, or any other reason.
 
 ### Computation Lab
 
