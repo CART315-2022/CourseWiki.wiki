@@ -43,6 +43,7 @@
 * In-class playtests
 
 ### Session 7:
+* **Prototype 1 playtest notes & reflections due**
 * **Prototype 2 due** (10%)
 * Unity Workshop
 
@@ -54,6 +55,7 @@
 * In-class playtests
 
 ### Session 9:
+* **Prototype 2 playtest notes & reflections due**
 * **Prototype 3 due** (10%)
 * Unity Workshop
 
@@ -63,6 +65,7 @@
 * _Assignment introduction: iterative prototyping_
 
 ### Session 11:
+* **Prototype 3 playtest notes & reflections due**
 * **Iterative prototype due** (10%)
 * Unity Workshop
 
@@ -72,4 +75,5 @@
 * _Assignment introduction: Project finalization_
 
 ### Session 13:
+* **Iterative prototype playtest notes & reflections due**
 * **Final project presentations** (12%)
