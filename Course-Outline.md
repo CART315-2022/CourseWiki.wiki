@@ -57,7 +57,7 @@ The Computation Lab (http://clab.concordia.ca/) is a service provided to student
 
 ### Department Syllabus
 
-For more information about general class, attendance, and grading policy in DCART, please refer to the [DCART Syllabus](https://github.com/CART315/CourseWiki/blob/main/Dept%20Syllabus%20_%20revised%2011%20Jan%202021.pdf).
+For more information about general class, attendance, and grading policy in DCART, please refer to the [DCART Syllabus](https://www.concordia.ca/content/dam/finearts/design/docs/dcart-undergraduate-syllabus.pdf).
 It also includes a list of student resources. 
 
 ### Academic Integrity
