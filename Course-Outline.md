@@ -6,7 +6,7 @@ Instructor: Joachim Despland-Lichtert
 
 Email: joachimdespland@gmail.com  
 
-Wiki: https://github.com/CART315/CourseWiki/wiki/
+Wiki: https://github.com/CART315-2022/CourseWiki/wiki/
 
 ### Description and basic structure
 
