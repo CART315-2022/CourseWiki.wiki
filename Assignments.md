@@ -4,7 +4,7 @@ Students will be introduced to a variety of accessible game-making tools and giv
 ### 15% - 3 in-class exercises
 Each exercise will be done in class, following the teacher's instructions, and uploaded to github before the next week.
 
-### 30% - 3 individual prototypes + design journal entries
+### 30% - 3 exploration prototypes + design journal entries
 Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
@@ -36,7 +36,7 @@ Students will choose their single most succesful prototype so far, to build upon
 
 For each prototype, on the day that the prototype is due the design journal must include:
 * Thought process for how previous playtest results inform the additions and changes made to the project
-* Design hypothesis to be answered by the iterative prototype
+* Design hypothesis (the question that the prototype is built to answer for yourself)
 * List of questions for playtesters
 
 On the week after the playtest is due, the design journal must also include:
