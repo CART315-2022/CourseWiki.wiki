@@ -33,7 +33,7 @@ More information on the [[Assignments]] page.
 
 ### Required Software
 Make sure you have the following installed:
-* Unity version 2020.2.1f1 (https://unity3d.com/get-unity/download)
+* Unity version 2020.3.25f1 (https://unity3d.com/get-unity/download)
 * Github Desktop (https://desktop.github.com/) or a git client you are familiar with
 * The Discord client (https://discord.com/)
 
