@@ -47,7 +47,7 @@
 * Unity Workshop
 
 ### Reading Week
-No class
+* No class
 
 ### Session 8:
 * **Prototype 2 playtest due** (5%)
