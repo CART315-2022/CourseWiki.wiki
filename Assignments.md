@@ -4,7 +4,7 @@ Students will be introduced to a variety of accessible game-making tools and giv
 ### 15% - 3 in-class exercises
 Each exercise will be done in class, following the teacher's instructions, and uploaded to github before the next week.
 
-### 36% - 3 individual prototypes + design journal entries
+### 30% - 3 individual prototypes + design journal entries
 Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
@@ -21,7 +21,7 @@ Grading criteria:
 * Are the different prototypes exploring distinct design questions?
 * How much was learned from the playtesting?
 
-### 20% - Playtesting
+### 28% - Playtesting
 During playtest weeks throughout the semester, each student will be assigned prototypes from other students to playtest. After playing the prototype, the playtest questions must be answered and any feedback posted as an "Issue" on the public Github project for the prototype. 
 
 One of the games among the ones assigned must be downloaded but not playtested until the in-class playtest, where it will be playtested on screenshare.
@@ -29,7 +29,7 @@ One of the games among the ones assigned must be downloaded but not playtested u
 Grading criteria: 
 * The prototypes were tested and feedback was posted
 
-### 12% - Iterative prototype + design journal entries
+### 10% - Iterative prototype + design journal entries
 Students will choose their single most succesful prototype so far, to build upon it and create a finished game through iterative prototyping. Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
