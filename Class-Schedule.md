@@ -46,8 +46,8 @@
 * **Prototype 2 due** (12%)
 * Unity Workshop
 
-### 3rd March
- No class - Reading Week
+### Reading Week
+No class
 
 ### Session 8:
 * **Prototype 2 playtest due** (5%)
