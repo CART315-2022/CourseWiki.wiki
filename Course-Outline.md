@@ -24,7 +24,7 @@ By the end of this course, you should be able to:
 ### Evaluation Summary
 * 1 limited scope introduction project (5%, pass/fail)
 * 3 in-class exercises (15%)
-* 3 Individual prototypes (30%)
+* 3 Exploration prototypes (30%)
 * 1 Iterative Prototype (10%)
 * 4 Playtests (28%)
 * Final game presentation (12%)
