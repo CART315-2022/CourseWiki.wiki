@@ -26,6 +26,7 @@
   * Physics, vector math
 
 ### Session 4: January 28
+* Topic: Playtesting
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
   * Shaders & lighting
@@ -35,7 +36,6 @@
 
 ### Session 5: February 4
 * **Prototype 1 due** (10%)
-* Topic: Playtesting
 * Unity Workshop
 
 ### Session 6: February 11
