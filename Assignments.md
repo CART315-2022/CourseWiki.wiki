@@ -8,7 +8,7 @@ Each exercise will be done in class, following the teacher's instructions, and u
 Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
-* Design hypothesis (the question that the prototype is built to answer for yourself)
+* Design hypothesis (the question that the prototype is built to answer for yourself) (Edit: a yes/no question, not "can i do this" or "is it possible to do this")
 * List of questions for playtesters
 
 On the week after the playtest is due, the design journal must also include:
